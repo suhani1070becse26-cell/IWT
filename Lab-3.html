@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Department - Chitkara University</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f5fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        header p {
+            color: #d5e3fa;
+            margin-top: 8px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #173b70;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e76f51;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(
+                rgba(15, 40, 80, 0.8),
+                rgba(15, 40, 80, 0.8)
+            ),
+            url("https://images.unsplash.com/photo-1519389950473-47ba0277781c")
+            center/cover;
+
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        /* Main Content */
+        main {
+            width: 85%;
+            margin: 35px auto;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: #173b70;
+            margin-bottom: 15px;
+        }
+
+        .about {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        /* Subject Cards */
+        .subjects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        article {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            border-left: 5px solid #e76f51;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        article h3 {
+            color: #173b70;
+            margin-bottom: 10px;
+        }
+
+        /* Aside */
+        .info {
+            background-color: #e2ebf8;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        .info ul {
+            padding-left: 25px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            .subjects {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            main {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Computer Science and Engineering</h1>
+        <p>Chitkara University | Learn, Innovate and Create</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h2>Welcome to CSE Department</h2>
+        <p>Building a strong foundation in technology and innovation.</p>
+    </section>
+
+    <main>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <h2>About the Department</h2>
+
+            <p>
+                The Department of Computer Science and Engineering
+                at Chitkara University offers a B.E. programme
+                focused on developing technical knowledge and
+                problem-solving skills. Students learn various
+                concepts of computing, programming and mathematics
+                through theoretical and practical learning.
+            </p>
+        </section>
+
+        <!-- Subjects Section -->
+        <section id="subjects">
+            <h2>Subjects We Are Learning</h2>
+
+            <div class="subjects">
+
+                <article>
+                    <h3>Web Development</h3>
+                    <p>
+                        Learning HTML, CSS and web technologies
+                        to create attractive and responsive websites.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Programming Languages</h3>
+                    <p>
+                        Understanding programming concepts,
+                        variables, loops, conditions and
+                        problem-solving techniques.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Fundamentals of Computer Science</h3>
+                    <p>
+                        Studying computer hardware, software,
+                        memory, operating systems and networks.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Mathematics</h3>
+                    <p>
+                        Learning calculus, differentiation,
+                        integration and mathematical concepts
+                        used in engineering.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Aside Section -->
+        <aside class="info">
+            <h2>Department Information</h2>
+            <ul>
+                <li>University: Chitkara University</li>
+                <li>Degree: Bachelor of Engineering (B.E.)</li>
+                <li>Branch: Computer Science and Engineering</li>
+                <li>Focus: Technology and Programming</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>Department of Computer Science and Engineering</h3>
+        <p>Chitkara University</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

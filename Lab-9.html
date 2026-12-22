@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal - Chitkara University</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #174878;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ffffff;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #174878;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e27a28;
+        }
+
+        /* Main Content */
+        main {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #174878;
+        }
+
+        /* Course Cards */
+        .courses {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .course {
+            background-color: #edf3f9;
+            padding: 15px;
+            flex: 1;
+            min-width: 180px;
+            border-radius: 5px;
+        }
+
+        /* Button */
+        button {
+            background-color: #174878;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #28669e;
+        }
+
+        /* Feedback Form */
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        #message {
+            color: green;
+            margin-top: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #174878;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                width: 92%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara Student Portal</h1>
+        <p>Your College Information at One Place</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section id="home">
+            <h2>Welcome, Student!</h2>
+
+            <p>
+                Welcome to the Chitkara Student Portal.
+                Here you can find information about your
+                courses, college announcements and academic activities.
+            </p>
+
+            <button onclick="welcomeMessage()">
+                Get Started
+            </button>
+
+            <p id="welcome"></p>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <div class="courses">
+
+                <div class="course">
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS and website development.</p>
+                </div>
+
+                <div class="course">
+                    <h3>Programming</h3>
+                    <p>Understand programming concepts and logic.</p>
+                </div>
+
+                <div class="course">
+                    <h3>Mathematics</h3>
+                    <p>Study important engineering mathematics topics.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Announcements -->
+        <section id="announcements">
+            <h2>Latest Announcements</h2>
+
+            <p>• Internal assessment schedule will be announced soon.</p>
+            <p>• Students should check their academic updates regularly.</p>
+            <p>• Library facilities are available for all students.</p>
+        </section>
+
+        <!-- Feedback Form -->
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <form onsubmit="submitFeedback(event)">
+
+                <label for="name">Suhani:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="feedbackText">Your Feedback:</label>
+                <textarea id="feedbackText" rows="4"
+                          placeholder="Write your feedback"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Chitkara Student Portal</p>
+    </footer>
+
+    <script>
+        function welcomeMessage() {
+            document.getElementById("welcome").textContent =
+                "Welcome! You can now explore the student portal.";
+        }
+
+        function submitFeedback(event) {
+            event.preventDefault();
+
+            let studentName =
+                document.getElementById("name").value;
+
+            document.getElementById("message").textContent =
+                "Thank you, " + studentName +
+                "! Your feedback has been submitted.";
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Information Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f2f4f7;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #203d5c;
+            color: white;
+            padding: 20px 30px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Page Layout */
+        .layout {
+            display: flex;
+            min-height: 85vh;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 220px;
+            background-color: #ffffff;
+            padding: 25px 15px;
+        }
+
+        nav h2 {
+            font-size: 18px;
+            color: #203d5c;
+        }
+
+        nav a {
+            display: block;
+            padding: 12px;
+            margin: 8px 0;
+            color: #333;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            background-color: #e3edf7;
+            color: #174878;
+        }
+
+        /* Keyboard Accessibility */
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #e27a28;
+            outline-offset: 3px;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            padding: 25px;
+        }
+
+        section, aside {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 7px;
+        }
+
+        h2 {
+            color: #203d5c;
+        }
+
+        /* Student Information */
+        .student-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .student-info img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Notice Area */
+        .notice {
+            border-left: 4px solid #e2a33b;
+            background-color: #fff8e9;
+            padding: 12px;
+            margin-top: 12px;
+        }
+
+        /* Form */
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #888;
+            border-radius: 4px;
+        }
+
+        button {
+            margin-top: 15px;
+            background-color: #203d5c;
+            color: white;
+            border: none;
+            padding: 11px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #315d85;
+        }
+
+        #response {
+            color: #176b38;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #203d5c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 700px) {
+            .layout {
+                flex-direction: column;
+            }
+
+            nav {
+                width: 100%;
+            }
+
+            nav a {
+                display: inline-block;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            .student-info {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Chitkara University | Student Dashboard</p>
+    </header>
+
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <nav aria-label="Student portal navigation">
+            <h2>Navigation</h2>
+
+            <a href="#profile">My Profile</a>
+            <a href="#academic">Academic Details</a>
+            <a href="#notices">Notice Board</a>
+            <a href="#contact">Contact Administration</a>
+        </nav>
+
+        <!-- Main Content -->
+        <main>
+
+            <!-- Profile Section -->
+            <section id="profile">
+                <h2>Student Profile</h2>
+
+                <div class="student-info">
+
+                    <img
+                        src="suhaniprofile.jpeg"
+                        alt="Illustration representing a student profile">
+
+                    <div>
+                        <h3>Welcome, Suhani!</h3>
+                        <p><strong>Programme:</strong> B.E. Computer Science</p>
+                        <p><strong>University:</strong> Chitkara University</p>
+                        <p><strong>Semester:</strong> First Semester</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Academic Section -->
+            <section id="academic">
+                <h2>Academic Details</h2>
+
+                <p><strong>Current Subjects:</strong></p>
+
+                <ul>
+                    <li>Web Development</li>
+                    <li>Programming Languages</li>
+                    <li>Computer Fundamentals</li>
+                    <li>Engineering Mathematics</li>
+                </ul>
+
+                <p>
+                    Students should regularly check their
+                    academic progress and course updates.
+                </p>
+            </section>
+
+            <!-- Notice Board -->
+            <aside id="notices">
+                <h2>Notice Board</h2>
+
+                <div class="notice">
+                    <h3>Assessment Update</h3>
+                    <p>Check the university portal for assessment schedules.</p>
+                </div>
+
+                <div class="notice">
+                    <h3>Library Notice</h3>
+                    <p>Students can use the library for academic resources.</p>
+                </div>
+            </aside>
+
+            <!-- Contact Form -->
+            <section id="contact">
+                <h2>Contact Administration</h2>
+
+                <p>
+                    Use this form to send a question or request
+                    to the college administration.
+                </p>
+
+                <form onsubmit="sendRequest(event)">
+
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        autocomplete="name"
+                        required>
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required>
+
+                    <label for="requestType">Request Type</label>
+                    <select id="requestType" name="requestType" required>
+                        <option value="">Choose a request type</option>
+                        <option>Academic Query</option>
+                        <option>Technical Support</option>
+                        <option>General Enquiry</option>
+                    </select>
+
+                    <label for="details">Describe Your Query</label>
+                    <textarea
+                        id="details"
+                        name="details"
+                        rows="4"
+                        required></textarea>
+
+                    <button type="submit">Send Request</button>
+
+                </form>
+
+                <p id="response" role="status"
+                   aria-live="polite"></p>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Chitkara University Student Portal</p>
+    </footer>
+
+    <script>
+        function sendRequest(event) {
+            event.preventDefault();
+
+            const name =
+                document.getElementById("fullName").value;
+
+            document.getElementById("response").textContent =
+                "Thank you, " + name +
+                ". Your request has been received.";
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>

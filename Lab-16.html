@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf2f8;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1::before {
+            content: "★ ";
+            color: #ffd166;
+        }
+
+        header h1::after {
+            content: " ★";
+            color: #ffd166;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #e76f51;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class :hover */
+        nav a:hover {
+            color: #173b70;
+            text-decoration: underline;
+        }
+
+        /* Main Container */
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        /* Heading with pseudo-elements */
+        h2 {
+            color: #173b70;
+            margin-bottom: 20px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #e76f51;
+            margin-top: 5px;
+        }
+
+        /* Student Cards */
+        .student {
+            background-color: #f5f7fa;
+            padding: 18px;
+            margin: 15px 0;
+            border-left: 5px solid #173b70;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class :hover */
+        .student:hover {
+            background-color: #dce8f7;
+            transform: translateX(8px);
+        }
+
+        /* Pseudo-class :nth-child() */
+        .student:nth-child(even) {
+            border-left-color: #e76f51;
+        }
+
+        /* Pseudo-element ::before */
+        .student::before {
+            content: "✓ ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::after */
+        .student::after {
+            content: " | Verified";
+            color: #16834a;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Registration Form */
+        input {
+            padding: 10px;
+            width: 100%;
+            margin: 10px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            outline: none;
+            border: 2px solid #173b70;
+            background-color: #f0f6ff;
+        }
+
+        button {
+            background-color: #173b70;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: #e76f51;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        footer p::before {
+            content: "© ";
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Welcome to Our College</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Students</a>
+        <a href="#">Registration</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Registered Students</h2>
+
+        <div class="student">
+            <h3>Rahul Sharma</h3>
+            <p>Course: Computer Science</p>
+            <p>Roll Number: 101</p>
+        </div>
+
+        <div class="student">
+            <h3>Priya Verma</h3>
+            <p>Course: Information Technology</p>
+            <p>Roll Number: 102</p>
+        </div>
+
+        <div class="student">
+            <h3>Aman Singh</h3>
+            <p>Course: Computer Science</p>
+            <p>Roll Number: 103</p>
+        </div>
+
+        <h2>Student Registration</h2>
+
+        <form>
+            <input type="text" placeholder="Enter your name">
+            <input type="email" placeholder="Enter your email">
+            <input type="text" placeholder="Enter your roll number">
+
+            <button type="submit">Register Now</button>
+        </form>
+
+    </div>
+
+    <footer>
+        <p>2026 Student Information Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

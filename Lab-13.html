@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product and Service Cards</title>
+
+    <style>
+
+        /* Universal box sizing */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Main webpage styling */
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f1f4f9;
+            color: #263247;
+        }
+
+        /* Main heading */
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            color: #1a3c8f;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #64748b;
+        }
+
+        /* Card container */
+        .card-container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        /* Individual service card */
+        .card {
+            width: 300px;
+            height: 390px;
+            padding: 25px;
+            margin: 10px;
+            background-color: white;
+            border: 2px solid #dce3ef;
+            border-radius: 12px;
+            text-align: center;
+
+            box-sizing: border-box;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        /* Card hover effect */
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
+            border-color: #1a3c8f;
+        }
+
+        /* Card heading */
+        .card h2 {
+            color: #1a3c8f;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Card description */
+        .description {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #64748b;
+            min-height: 65px;
+        }
+
+        /* Price styling */
+        .price {
+            font-size: 25px;
+            font-weight: bold;
+            color: #176b50;
+            margin: 20px 0;
+        }
+
+        /* Feature list */
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* Button styling */
+        .card button {
+            width: 100%;
+            padding: 11px;
+            background-color: #1a3c8f;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #10275e;
+        }
+
+        /* Featured card */
+        .featured {
+            border: 2px solid #176b50;
+            background-color: #f5fff9;
+        }
+
+        .featured h2 {
+            color: #176b50;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 45px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+                height: auto;
+                min-height: 390px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Header -->
+    <header>
+        <h1>Our Products and Services</h1>
+        <p>Choose the plan that best suits your needs.</p>
+    </header>
+
+    <!-- Product and Service Cards -->
+    <main class="card-container">
+
+        <!-- First Card -->
+        <section class="card">
+
+            <h2>Basic Plan</h2>
+
+            <p class="description">
+                A simple plan for beginners who want to
+                explore our basic services.
+            </p>
+
+            <p class="price">₹499/month</p>
+
+            <ul class="features">
+                <li>Basic Support</li>
+                <li>5 Projects</li>
+                <li>Standard Features</li>
+            </ul>
+
+            <button type="button">Choose Plan</button>
+
+        </section>
+
+        <!-- Second Card -->
+        <section class="card featured">
+
+            <h2>Standard Plan</h2>
+
+            <p class="description">
+                A suitable option for students and
+                individuals who need additional features.
+            </p>
+
+            <p class="price">₹999/month</p>
+
+            <ul class="features">
+                <li>Priority Support</li>
+                <li>15 Projects</li>
+                <li>Extra Features</li>
+            </ul>
+
+            <button type="button">Choose Plan</button>
+
+        </section>
+
+        <!-- Third Card -->
+        <section class="card">
+
+            <h2>Premium Plan</h2>
+
+            <p class="description">
+                An advanced plan designed for users
+                who require complete service access.
+            </p>
+
+            <p class="price">₹1499/month</p>
+
+            <ul class="features">
+                <li>24/7 Support</li>
+                <li>Unlimited Projects</li>
+                <li>All Premium Features</li>
+            </ul>
+
+            <button type="button">Choose Plan</button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Products and Services. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
